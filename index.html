@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgriRent | Farm Equipment Marketplace</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="loginScreen" class="login-screen">
+  <button type="button" class="lang-toggle lang-float" title="Language / زبان"><svg class="lang-ico" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.7 2.8 4 6 4 9.5s-1.3 6.7-4 9.5c-2.7-2.8-4-6-4-9.5s1.3-6.7 4-9.5z"/></svg><span class="lang-label">اردو</span></button>
+  <div class="login-visual"><div class="login-brand"><img src="assets/agrirent-logo.svg" alt="AgriRent logo"><span>AgriRent</span></div><div class="login-visual-copy"><span class="eyebrow">SMART AGRICULTURE RENTAL</span><h1>Better farming<br>starts with the<br>right equipment.</h1><p>Find, rent and share agricultural machines with ease.</p></div><div class="login-photo"><img src="assets/tractor.jpg" alt="Tractor in a green field"></div><div class="login-benefits"><span>✦ Easy rentals</span><span>✦ Trusted owners</span><span>✦ Clear agreements</span></div></div>
+  <div class="login-panel"><div class="login-card"><div class="mobile-brand"><img src="assets/agrirent-logo.svg" alt=""><b>AgriRent</b></div><span class="eyebrow">WELCOME TO AGRIRENT</span><h2>Sign in to continue</h2><p class="login-sub">Choose your account type and enter your login details.</p><div class="login-roles"><button type="button" data-login-role="user" class="selected"><span>♙</span><b>User Login</b><small>Rent or list equipment</small></button><button type="button" data-login-role="admin"><span>♜</span><b>Admin Login</b><small>Manage the platform</small></button></div><form id="loginForm"><label>Username</label><input id="loginUser" autocomplete="username" required><label>Password</label><input id="loginPass" type="password" autocomplete="current-password" required><div id="loginError" class="login-error"></div><button class="btn login-submit">Login to AgriRent →</button></form><div class="sample-credentials"><b>Sample login accounts</b><div>User: <code>user123</code> / <code>user123</code></div><div>Admin: <code>admin</code> / <code>admin123</code></div></div><p class="login-foot">AgriRent · Rent • Farm • Grow</p></div></div>
+</section>
+<div id="app" class="app-hidden">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#" data-page="home"><img class="brand-logo-img" src="assets/agrirent-logo.svg" alt="AgriRent"><span><b>AgriRent</b><small>Farm equipment marketplace</small></span></a>
+    <div class="side-label" id="sideLabel">MARKETPLACE</div><nav id="nav"></nav>
+    <div class="side-bottom"><span class="online-dot"></span> Account active <button id="logoutSide" title="Log out">Log out</button></div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <button class="mobile-menu" id="mobileMenu">☰</button>
+      <div><div class="crumb">AGRIRENT / <span id="crumbPage">HOME</span></div><h1 id="pageTitle">Find farm equipment</h1></div>
+      <div class="top-right"><button type="button" class="lang-toggle" title="Language / زبان"><svg class="lang-ico" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.7 2.8 4 6 4 9.5s-1.3 6.7-4 9.5c-2.7-2.8-4-6-4-9.5s1.3-6.7 4-9.5z"/></svg><span class="lang-label">اردو</span></button><button class="avatar" id="roleButton" title="Log out">U</button></div>
+    </header>
+    <section id="view" class="view"></section>
+    <footer>© 2026 AgriRent <span>Simple equipment rental for better farming.</span></footer>
+  </main>
+</div>
+<div id="modalRoot"></div>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body></html>
